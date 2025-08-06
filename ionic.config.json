@@ -1,0 +1,7 @@
+{
+  "name": "test-project-nw2g",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
